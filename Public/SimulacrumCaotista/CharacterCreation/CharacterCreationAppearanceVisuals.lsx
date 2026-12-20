@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="331"/>
+	<region id="CharacterCreationAppearanceVisuals">
+		<node id="root">
+			<children>
+				<!-- Única "cabeça": o elmo do Animated Armor -->
+				<node id="CharacterCreationAppearanceVisual">
+					<attribute id="BodyShape" type="uint8" value="0"/>
+					<attribute id="BodyType" type="uint8" value="0"/>
+					<attribute id="DefaultSkinColor" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+					<attribute id="DisplayName" type="TranslatedString" handle="hace0b18cg9031g4cfdg8354g1a88f5c7a973" version="1"/>
+					<attribute id="RaceUUID" type="guid" value="c0169f32-963d-41ac-a42a-e4e889fc52e2"/>
+					<attribute id="SlotName" type="FixedString" value="Head"/>
+					<attribute id="UUID" type="guid" value="0ce28fcb-f304-42e0-9795-11312c408b36"/>
+					<attribute id="VisualResource" type="guid" value="77819cfc-c181-4d9f-ec84-d8eb615a225c"/>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

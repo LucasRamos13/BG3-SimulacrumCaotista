@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="331"/>
+	<region id="Tags">
+		<node id="Tags">
+			<attribute id="Description" type="LSString" value="|Simulacrum|"/>
+			<attribute id="DisplayDescription" type="TranslatedString" handle="hf5964525gd2c1g4fa3g9c3bgb38bde78e937" version="1"/>
+			<attribute id="DisplayName" type="TranslatedString" handle="h080c00a9gbbdbg4f73ga06bg4263f14bceb7" version="1"/>
+			<attribute id="Icon" type="FixedString" value=""/>
+			<attribute id="Name" type="FixedString" value="SIMULACRUM"/>
+			<attribute id="UUID" type="guid" value="7f9a01de-fe5b-4b18-bc20-e3edbaa85d56"/>
+			<children>
+				<node id="Categories">
+					<children>
+						<node id="Category"><attribute id="Name" type="LSString" value="Code"/></node>
+						<node id="Category"><attribute id="Name" type="LSString" value="Dialog"/></node>
+						<node id="Category"><attribute id="Name" type="LSString" value="Race"/></node>
+						<node id="Category"><attribute id="Name" type="LSString" value="PlayerRace"/></node>
+						<node id="Category"><attribute id="Name" type="LSString" value="CharacterSheet"/></node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

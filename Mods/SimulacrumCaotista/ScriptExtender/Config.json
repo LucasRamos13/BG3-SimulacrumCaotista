@@ -1,0 +1,7 @@
+{
+    "RequiredVersion": 5,
+    "ModTable": "SimulacrumCaotista",
+    "FeatureFlags": [
+        "Lua"
+    ]
+}

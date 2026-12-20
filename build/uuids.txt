@@ -1,0 +1,25 @@
+085f82ea-47e4-4496-b05e-876c83c013bc  UUID do mod unificado SimulacrumCaotista (meta.lsx)
+
+# Simulacrum (raça)
+0125994d-b4db-4b85-8d86-4f89514b723a  UUID do mod (meta.lsx)
+c0169f32-963d-41ac-a42a-e4e889fc52e2  UUID da raça
+aac1469b-c2b1-40d6-9b0e-7793484dabec  ProgressionTableUUID
+7f9a01de-fe5b-4b18-bc20-e3edbaa85d56  Tag da raça
+9a0b6d87-1a20-4a03-8c9f-f47c4a413eeb  handle DisplayName (h9a0b6d87g...)
+59a438e7-cb24-4f14-952e-e4b55b201eba  handle Description (h59a438e7g...)
+
+# Caotista (subclasse)
+MOD 0c317d25-612b-4165-84f8-5baa4a0bf2c1
+SUBCLASSE 43faf411-0ffa-4225-902a-2401c7f9f82c
+TABELA 739c9553-77af-46dd-955a-a78106b88e12
+PROG3 7863c54c-bdfc-4095-ba0e-d2e19ddf3fe2
+PROG5 78223eec-ffc2-4768-9fab-2b18decdf891
+PROG9 e65e5258-2ff7-4d42-9052-ce3c2689adf8
+PROG13 c504f043-ef6b-44e2-bf15-e317f224c3ff
+PROG15 6ab4217d-1552-430f-a4e7-6be96cc10e74
+PROG17 b404fcec-5aa7-4517-a38f-b02828ca2e37
+LISTA3 344c6a07-da88-46e7-9415-195be387cbda
+LISTA5 1026f406-e671-4392-beab-3018cb76bafc
+LISTA9 c3fcb5fb-d705-4ca7-8205-f4e3599fe31d
+LISTA13 c1ee2e8d-f8a4-40d6-9644-35adabfafcdb
+LISTA17 7dbc5003-1bf7-4923-978d-74bcc760880a

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="331"/>
+	<region id="Progressions">
+		<node id="root">
+			<children>
+				<node id="Progression">
+					<attribute id="AllowImprovement" type="bool" value="false"/>
+					<attribute id="Boosts" type="LSString" value="ActionResource(Movement,9,0)"/>
+					<attribute id="Level" type="uint8" value="1"/>
+					<attribute id="Name" type="LSString" value="Simulacrum"/>
+					<attribute id="PassivesAdded" type="LSString" value="Simulacrum_IntegratedProtection;Simulacrum_ConstructedResilience;Simulacrum_SentrysRest;Simulacrum_SpecializedDesign;Simulacrum_BallisticTraining;Simulacrum_ForearmCannon"/>
+					<attribute id="ProgressionType" type="uint8" value="2"/>
+					<attribute id="Selectors" type="LSString" value="SelectSkills(f974ebd6-3725-4b90-bb5c-2b647d41615d,1,Simulacrum_SpecializedDesign)"/>
+					<attribute id="TableUUID" type="guid" value="aac1469b-c2b1-40d6-9b0e-7793484dabec"/>
+					<attribute id="UUID" type="guid" value="68545776-d6ba-454b-8f8f-c52f5639c54e"/>
+				</node>
+				<node id="Progression">
+					<attribute id="Level" type="uint8" value="3"/>
+					<attribute id="Name" type="LSString" value="Simulacrum"/>
+					<attribute id="PassivesAdded" type="LSString" value="Simulacrum_DeflectingPlates"/>
+					<attribute id="ProgressionType" type="uint8" value="2"/>
+					<attribute id="TableUUID" type="guid" value="aac1469b-c2b1-40d6-9b0e-7793484dabec"/>
+					<attribute id="UUID" type="guid" value="6af1c4d4-3642-44e5-905d-945a624c0b8c"/>
+				</node>
+				<node id="Progression">
+					<attribute id="Level" type="uint8" value="5"/>
+					<attribute id="Name" type="LSString" value="Simulacrum"/>
+					<attribute id="PassivesAdded" type="LSString" value="Simulacrum_BastionMode"/>
+					<attribute id="ProgressionType" type="uint8" value="2"/>
+					<attribute id="TableUUID" type="guid" value="aac1469b-c2b1-40d6-9b0e-7793484dabec"/>
+					<attribute id="UUID" type="guid" value="2fbb9fec-9d5f-4b9a-8170-db09b81a4eca"/>
+				</node>
+				<!-- Caotista (subclasse de Artífice) -->
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="3"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Caotista_NucleoInstavel;Caotista_TiroDesestabilizador"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(344c6a07-da88-46e7-9415-195be387cbda,Caotista,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="7863c54c-bdfc-4095-ba0e-d2e19ddf3fe2"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="5"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack;Caotista_Ricochete"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(1026f406-e671-4392-beab-3018cb76bafc,Caotista,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="78223eec-ffc2-4768-9fab-2b18decdf891"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="9"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Caotista_CaosControlado"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(c3fcb5fb-d705-4ca7-8205-f4e3599fe31d,Caotista,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="e65e5258-2ff7-4d42-9052-ce3c2689adf8"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="13"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value=""/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(c1ee2e8d-f8a4-40d6-9644-35adabfafcdb,Caotista,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="c504f043-ef6b-44e2-bf15-e317f224c3ff"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="15"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value="Caotista_NucleoCritico"/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value=""/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="6ab4217d-1552-430f-a4e7-6be96cc10e74"/>
+                </node>
+                <node id="Progression">
+                    <attribute id="Level" type="uint8" value="17"/>
+                    <attribute id="Name" type="LSString" value="Caotista"/>
+                    <attribute id="PassivesAdded" type="LSString" value=""/>
+                    <attribute id="ProgressionType" type="uint8" value="1"/>
+                    <attribute id="Selectors" type="LSString" value="AddSpells(7dbc5003-1bf7-4923-978d-74bcc760880a,Caotista,,,AlwaysPrepared)"/>
+                    <attribute id="TableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="UUID" type="guid" value="b404fcec-5aa7-4517-a38f-b02828ca2e37"/>
+                </node>
+			</children>
+		</node>
+	</region>
+</save>

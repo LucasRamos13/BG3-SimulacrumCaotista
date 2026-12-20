@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="319"/>
+    <region id="Outcomes">
+        <node id="root">
+            <children>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Heal"/>
+                    <attribute id="UUID" type="guid" value="c2d114bd-7fe5-5bdb-b154-197e5566f3f4"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Shield"/>
+                    <attribute id="UUID" type="guid" value="dbb34d1f-d93d-5558-8857-a5c59e083ae7"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Fly"/>
+                    <attribute id="UUID" type="guid" value="8a27b9e7-71d8-58ea-9f6b-178ae61cd387"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_ActionSurge"/>
+                    <attribute id="UUID" type="guid" value="03820b88-a9d5-5ec2-8c61-7e750f091691"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Teleport"/>
+                    <attribute id="UUID" type="guid" value="a1874883-bb01-543b-a33e-11600127da26"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_ArmorUp"/>
+                    <attribute id="UUID" type="guid" value="75392edd-b3bb-507d-8c7d-f89014cbfa74"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_DependableHealing"/>
+                    <attribute id="UUID" type="guid" value="19ee3408-6597-54e0-884d-ac90c4597b25"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Heal2d10"/>
+                    <attribute id="UUID" type="guid" value="378bbe1b-7b33-5717-9776-497e07b8e5f9"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_InvisibilitySelf"/>
+                    <attribute id="UUID" type="guid" value="1f0ebe16-73d0-57f2-be3a-8362813a8cde"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_MirrorImage"/>
+                    <attribute id="UUID" type="guid" value="69e6a8f5-39d9-52e5-be89-9b979e0f033c"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_PhysicalResistance"/>
+                    <attribute id="UUID" type="guid" value="9da720d4-d6db-54f9-9bdf-5770307941c7"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_StaticShock"/>
+                    <attribute id="UUID" type="guid" value="2f1f8c05-7904-5436-be8f-803210a615cc"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_PushBack"/>
+                    <attribute id="UUID" type="guid" value="4f922664-fff3-5aa0-b99a-ad58db16352b"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Hearty"/>
+                    <attribute id="UUID" type="guid" value="8b98687b-4e47-591a-b4b4-3a529d86247d"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_MassBlink"/>
+                    <attribute id="UUID" type="guid" value="523f48d0-413a-50d5-8cdc-5a7ee47a26ee"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_StatIncrease_Base"/>
+                    <attribute id="UUID" type="guid" value="daed36b5-5d32-5809-bdb0-0d08bc09e331"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_SummonFriendlySpectator"/>
+                    <attribute id="UUID" type="guid" value="1befedaf-37a1-5251-bc69-959fc1fcba1a"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_JamSession"/>
+                    <attribute id="UUID" type="guid" value="e4a495c7-c38f-51be-a04e-75e88df16903"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_MassCharmPerson"/>
+                    <attribute id="UUID" type="guid" value="d10f5742-0692-5ac1-8bf4-9a8fd1c526bd"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_MassHelp"/>
+                    <attribute id="UUID" type="guid" value="8f1cab0f-cc18-5d7f-880a-ea35991bb0a6"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_HeroesFeast"/>
+                    <attribute id="UUID" type="guid" value="1fee23c4-eed6-5da5-93b9-ba8b104ad492"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Positivo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_MindSanctuary"/>
+                    <attribute id="UUID" type="guid" value="64a4ce6a-404d-5f49-ab0c-b9f660f8c18a"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Entangle"/>
+                    <attribute id="UUID" type="guid" value="56afb8a9-4f79-5d3c-afd0-effea6ab4653"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_SpikeGrowth"/>
+                    <attribute id="UUID" type="guid" value="bf981997-ee8c-573b-acb8-2aeda48c18c1"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Banished"/>
+                    <attribute id="UUID" type="guid" value="2da2a418-16bf-5835-a82c-b9a943ed6703"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_ConfuseSelf"/>
+                    <attribute id="UUID" type="guid" value="afe965cf-de58-5cf6-b8de-574c74a8b9f9"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_FrightenedSelf"/>
+                    <attribute id="UUID" type="guid" value="12962748-0f4e-5721-9aa8-f978fdd1bb64"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Incapacitated"/>
+                    <attribute id="UUID" type="guid" value="b3161ca1-206d-5af6-866b-e1940d075070"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_PetrifySelf"/>
+                    <attribute id="UUID" type="guid" value="bac1b72f-d3dc-5bb1-aced-6a94734fde1a"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_PolymorphCheese"/>
+                    <attribute id="UUID" type="guid" value="44434195-3d85-5be1-a05f-81ccf6182ab3"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_PolymorphSelfSheep"/>
+                    <attribute id="UUID" type="guid" value="9cd0a800-a95f-56db-990e-118747ecae36"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_StatDecrease_Base"/>
+                    <attribute id="UUID" type="guid" value="66d74871-6dc1-5c3b-9c3b-74f612b4330b"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagicD100_FireballSelf"/>
+                    <attribute id="UUID" type="guid" value="6ce43e37-d5fc-5eb0-9cfd-8e756f142b8c"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Grease"/>
+                    <attribute id="UUID" type="guid" value="063f817c-ce9b-5f48-ad24-73ae496b6c59"/>
+                </node>
+                <node id="Outcome">
+                    <attribute id="GroupName" type="FixedString" value="Caotista_Negativo"/>
+                    <attribute id="Spell" type="FixedString" value="Shout_WildMagic_Charmed"/>
+                    <attribute id="UUID" type="guid" value="4513dd5f-c5c6-5d8a-a474-3d8f6f850cd2"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

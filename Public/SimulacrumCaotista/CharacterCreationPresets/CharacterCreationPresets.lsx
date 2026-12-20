@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="331"/>
+	<region id="CharacterCreationPresets">
+		<node id="root">
+			<children>
+				<node id="CharacterCreationPreset">
+					<attribute id="BodyShape" type="uint8" value="0"/>
+					<attribute id="BodyType" type="uint8" value="0"/>
+					<attribute id="CloseUpA" type="FixedString" value="HUM_M_Camera_Closeup_A"/>
+					<attribute id="CloseUpB" type="FixedString" value="HUM_M_Camera_Closeup_B"/>
+					<attribute id="Overview" type="FixedString" value="HUM_M_Camera_Overview_A"/>
+					<attribute id="RaceUUID" type="guid" value="c0169f32-963d-41ac-a42a-e4e889fc52e2"/>
+					<attribute id="RootTemplate" type="guid" value="e44575a3-3965-44e2-a99c-381c1c8274ea"/>
+					<attribute id="SubRaceUUID" type="guid" value="00000000-0000-0000-0000-000000000000"/>
+					<attribute id="UUID" type="guid" value="6f65ad95-0474-4aff-b9d0-16ed7922548d"/>
+					<attribute id="VOLinesTableUUID" type="guid" value="14df8f45-90af-4bd0-8024-42624da9976e"/>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

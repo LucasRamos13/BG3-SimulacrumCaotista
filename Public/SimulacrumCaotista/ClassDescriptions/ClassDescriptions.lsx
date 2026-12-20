@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="331"/>
+    <region id="ClassDescriptions">
+        <node id="root">
+            <children>
+                <!-- Subclasse do Artífice (mod Artificer, classe 03f972eb-…). Campos copiados do Artilheiro. -->
+                <node id="ClassDescription">
+                    <attribute id="CanLearnSpells" type="bool" value="true"/>
+                    <attribute id="CharacterCreationPose" type="guid" value="0f07ec6e-4ef0-434e-9a51-1353260ccff8"/>
+                    <attribute id="Description" type="TranslatedString" handle="h8671ad30g0a01g5887gb114g7c44e5357d84" version="1"/>
+                    <attribute id="DisplayName" type="TranslatedString" handle="h464ad658g1c72g55degae95g0a589f9eb160" version="1"/>
+                    <attribute id="IsDefaultForUseSpellAction" type="bool" value="false"/>
+                    <attribute id="LearningStrategy" type="uint8" value="1"/>
+                    <attribute id="MustPrepareSpells" type="bool" value="true"/>
+                    <attribute id="Name" type="FixedString" value="Caotista"/>
+                    <attribute id="ParentGuid" type="guid" value="03f972eb-de3c-4cdb-9050-e8e3fa0526eb"/>
+                    <attribute id="PrimaryAbility" type="uint8" value="4"/>
+                    <attribute id="ProgressionTableUUID" type="guid" value="739c9553-77af-46dd-955a-a78106b88e12"/>
+                    <attribute id="SoundClassType" type="FixedString" value="Sorcerer"/>
+                    <attribute id="SpellCastingAbility" type="uint8" value="4"/>
+                    <attribute id="SpellList" type="guid" value="af3aa11f-cc98-412f-a85e-7fae4561a4d4"/>
+                    <attribute id="UUID" type="guid" value="43faf411-0ffa-4225-902a-2401c7f9f82c"/>
+                    <children>
+                        <node id="Tags">
+                            <attribute id="Object" type="guid" value="6fe3ae27-dc6c-4fc9-9245-710c790c396c"/>
+                        </node>
+                        <node id="Tags">
+                            <attribute id="Object" type="guid" value="7773ae27-dc6c-4fc9-9245-710c790c396c"/>
+                        </node>
+                    </children>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>

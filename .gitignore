@@ -1,0 +1,5 @@
+build/out/
+build/staging/
+build/__pycache__/
+*.pak
+referencia/vanilla/

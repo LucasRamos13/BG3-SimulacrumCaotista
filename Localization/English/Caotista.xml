@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <content contentuid="h464ad658g1c72g55degae95g0a589f9eb160" version="1">Caotista</content>
+  <content contentuid="h8671ad30g0a01g5887gb114g7c44e5357d84" version="1">An Artificer who built their firearms around a sliver of raw wild magic. Every shot is a gamble with reality: the Caotista turns surges into weapons and learns, in time, to hold the chaos steady or let it run free.</content>
+  <content contentuid="hb34ccb2cgf268g5d78g9c5egd700d0e81650" version="1">Unstable Core</content>
+  <content contentuid="hd0d046f8g9efcg5e85g98e7g244971b8b8d5" version="1">Each time you hit a creature with a firearm, roll a d20. On a 1, a Wild Magic Surge erupts from you, drawn from the full Wild Magic table.</content>
+  <content contentuid="ha23894e0gb378g5509g9c79g4f9a534d42a1" version="1">Destabilizing Shot</content>
+  <content contentuid="h856c5a74gad4fg5bbfgb3c1gfb0b0ad5be10" version="1">When you land a Critical Hit with a firearm, the target must succeed a Constitution Saving Throw against your spell save DC or suffer a harmful Wild Magic Surge.</content>
+  <content contentuid="h6bbc443cgaca0g507fg9e32gd8f4a920b2b1" version="1">Ricochet</content>
+  <content contentuid="hd69a8c99gfc7bg5eb6gb09agaa2caf4bec19" version="1">When you land a Critical Hit with a firearm, or your Unstable Core surges, the bullet ricochets to another enemy within 6m and deals your ranged weapon damage.</content>
+  <content contentuid="h28af749bg2ed6g5b4eg8e58g11f1f17f08d2" version="1">The bullet ricochets to a nearby enemy.</content>
+  <content contentuid="h15310fe9g7fb6g588fg8089g48cd55b7b83b" version="1">Controlled Chaos</content>
+  <content contentuid="h47bd43c3gdfe7g552cg933cgb89251b1c9ea" version="1">When your Unstable Core surges, two surges are rolled instead of one and appear on your hotbar as free spells. Cast the one you want; the other vanishes.</content>
+  <content contentuid="hbfce94a1gfa73g5dbbg86d0g7d9605a7c367" version="1">Critically Stable Core</content>
+  <content contentuid="h3e96a363gc793g517bgba34g974019bb1cae" version="1">Switch freely between two states, at no cost.&lt;br&gt;&lt;br&gt;&lt;b&gt;Stable&lt;/b&gt; (off): your Unstable Core only produces beneficial surges.&lt;br&gt;&lt;b&gt;Unstable&lt;/b&gt; (on): every firearm hit triggers a surge, either a harmful one on the target or a beneficial one on you. Your core still rolls its own surge, and it may backfire.</content>
+  <content contentuid="h53a64f87g015bg5e35g8c91ga0069a81dfd3" version="1">Core: Unstable</content>
+  <content contentuid="h9aa5092eg7ba7g5684g9a5bg8cfe120240d7" version="1">Every firearm hit triggers a surge: harmful on the target or beneficial on you. Your own core surges may backfire.</content>
+  <content contentuid="hd63de1acge121g52d3g880dg50d97cb4ec81" version="1">Controlled Chaos</content>
+  <content contentuid="h90ee9172g967fg523cga573gf28377f9e6ce" version="1">Two Wild Magic Surges are waiting on your hotbar. Cast the one you want; the other vanishes.</content>
+</contentList>

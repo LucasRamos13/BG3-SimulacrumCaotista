@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="196" viewBox="0 0 196 196">
+  <defs>
+    <!-- silhueta: elmo + gorjal -->
+    <g id="forma">
+      <!-- cúpula e guardas de bochecha -->
+      <path d="M98 22 C134 22 156 46 158 82 L158 120 C158 136 148 148 134 154 L122 160 L74 160 L62 154 C48 148 38 136 38 120 L38 82 C40 46 62 22 98 22 Z"/>
+      <!-- gorjal / pescoço segmentado -->
+      <path d="M70 164 L126 164 L132 176 L64 176 Z"/>
+    </g>
+    <mask id="recortes" maskUnits="userSpaceOnUse" x="0" y="0" width="196" height="196">
+      <rect width="196" height="196" fill="white"/>
+      <g fill="black" stroke="black">
+        <!-- crista central -->
+        <path d="M95 30 L101 30 L101 70 L95 70 Z" stroke="none"/>
+        <!-- aba da viseira -->
+        <path d="M46 84 Q98 70 150 84" fill="none" stroke-width="5"/>
+        <!-- fenda dos olhos (T) -->
+        <path d="M56 98 Q76 92 92 99 L92 106 Q76 101 58 107 Z" stroke="none"/>
+        <path d="M140 98 Q120 92 104 99 L104 106 Q120 101 138 107 Z" stroke="none"/>
+        <!-- respiradouros -->
+        <rect x="80" y="124" width="4" height="16" rx="2" stroke="none"/>
+        <rect x="88" y="126" width="4" height="18" rx="2" stroke="none"/>
+        <rect x="104" y="126" width="4" height="18" rx="2" stroke="none"/>
+        <rect x="112" y="124" width="4" height="16" rx="2" stroke="none"/>
+        <!-- costuras das guardas de bochecha -->
+        <path d="M62 112 Q66 136 80 152" fill="none" stroke-width="4"/>
+        <path d="M134 112 Q130 136 116 152" fill="none" stroke-width="4"/>
+        <!-- rebites -->
+        <circle cx="52" cy="72" r="3.5" stroke="none"/>
+        <circle cx="144" cy="72" r="3.5" stroke="none"/>
+        <circle cx="48" cy="118" r="3.5" stroke="none"/>
+        <circle cx="148" cy="118" r="3.5" stroke="none"/>
+        <!-- núcleo arcano na testa -->
+        <path d="M98 50 L106 60 L98 70 L90 60 Z" fill="none" stroke-width="4"/>
+        <!-- segmentos do gorjal -->
+        <path d="M66 170 L130 170" stroke-width="3"/>
+      </g>
+    </mask>
+    <clipPath id="esq"><rect x="0" y="0" width="98" height="196"/></clipPath>
+    <clipPath id="dir"><rect x="98" y="0" width="98" height="196"/></clipPath>
+  </defs>
+  <g mask="url(#recortes)" fill="white">
+    <use href="#forma" clip-path="url(#esq)"/>
+    <use href="#forma" clip-path="url(#dir)" opacity="0.67"/>
+  </g>
+</svg>

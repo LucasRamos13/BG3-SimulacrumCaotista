@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <!-- Race -->
+  <content contentuid="h9a0b6d87g1a20g4a03g8c9fgf47c4a413eeb" version="1">Simulacrum</content>
+  <content contentuid="h59a438e7gcb24g4f14g952ege4b55b201eba" version="1">Suits of enchanted plate given purpose and will. A Simulacrum is no empty armour: a spark of arcane intellect drives every rivet, and it was built to stand where others fall.</content>
+  <content contentuid="hace0b18cg9031g4cfdg8354g1a88f5c7a973" version="1">Sentinel Helm</content>
+  <!-- Tag -->
+  <content contentuid="h080c00a9gbbdbg4f73ga06bg4263f14bceb7" version="1">Simulacrum</content>
+  <content contentuid="hf5964525gd2c1g4fa3g9c3bgb38bde78e937" version="1">Constructs of enchanted plate.</content>
+  <!-- Passives -->
+  <content contentuid="hfa527fb5g87acg4ca9gbd0fg4a831e5a093b" version="1">Integrated Protection</content>
+  <content contentuid="h431cecd8g2a10g4664gaf2fgbd4899d25159" version="1">Your body is armoured plate. You gain a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;.</content>
+  <content contentuid="h7c8a0064g0f3cg4487g860fgafa2511e832e" version="1">Constructed Resilience</content>
+  <content contentuid="hf396f1cfg6f0eg4a80gbbdbg4766dbe4e4f8" version="1">You have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throws&lt;/LSTag&gt; against being &lt;LSTag Type="Status" Tooltip="POISONED"&gt;Poisoned&lt;/LSTag&gt; and &lt;LSTag Tooltip="Resistant"&gt;Resistance&lt;/LSTag&gt; to Poison damage. You can't contract diseases and magic can't put you to sleep.</content>
+  <content contentuid="he0a2e97bg766fg47a5g843eg332d7e62a8e9" version="1">Sentry's Rest</content>
+  <content contentuid="h79dd5ff3gf4a8g4fd9ga9bdgacb8d1c4bda7" version="1">You don't need to sleep: you can't become Exhausted.</content>
+  <content contentuid="h07699380g7ad8g403bg8ac4g2c119140f56b" version="1">Specialised Design</content>
+  <content contentuid="hebf2fed6g9af4g48d1g870bgbe0223f526bb" version="1">You were built for a purpose. You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; in one skill of your choice.</content>
+  <!-- Defense / firearms -->
+  <content contentuid="h2b5e6a70ga903g488ag936ege99ddea8b6a7" version="1">Ballistic Training</content>
+  <content contentuid="h52a1a78ag1270g4f81g8a9cg6a8052555bb5" version="1">Your frame was calibrated for ranged combat. You gain &lt;LSTag Tooltip="Proficiency"&gt;Proficiency&lt;/LSTag&gt; with crossbows and firearms, and a +1 bonus to ranged weapon &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;.</content>
+  <content contentuid="hd026b34eg647bg4429gb0f4gd3a50716b247" version="1">Forearm Cannon</content>
+  <content contentuid="h1f760709gc243g44c4ga394g47f229a3f9e1" version="1">When an enemy leaves your melee reach, the arcane cannon in your forearm fires at it as a reaction (you can switch between this and a normal opportunity attack in the Reactions panel). Deals 2d6 Force damage, increasing to 3d6 at level 5 and 4d6 at level 11.</content>
+  <content contentuid="h8e2e112cgd5ebg4cacg9ad9g18e8f18c29d4" version="1">Deflecting Plates</content>
+  <content contentuid="hc64e6b2fgadccg4800ga598g773dab8d5505" version="1">Your plating deflects every blow. Slashing, Piercing and Bludgeoning damage you take is reduced by your proficiency bonus (2, rising to 6 at level 17).</content>
+  <content contentuid="h17ca41fagbe86g41f4gbee3gd658cd47b758" version="1">Bastion Mode</content>
+  <content contentuid="h20d81737g5aa4g40c8g8f51gc4fec76d091e" version="1">Anchor yourself in place. While active, you gain +2 &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;, &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on ranged weapon attacks and on Athletics checks, and can't be knocked &lt;LSTag Type="Status" Tooltip="PRONE"&gt;Prone&lt;/LSTag&gt;, but you can't move.</content>
+  <content contentuid="h7e258a58g8a3fg4506gb96fgba4cd94f0e8f" version="1">Bastion Mode</content>
+  <content contentuid="h0ccc36d6gf162g4bd8gaf85gb32772dab434" version="1">Anchored: +2 Armour Class, Advantage on ranged weapon attacks and Athletics checks, can't be knocked Prone. Can't move.</content>
+</contentList>

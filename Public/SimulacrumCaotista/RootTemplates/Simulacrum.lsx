@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="0"/>
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<!-- Herda de Humans_Male_Player (esqueleto humano = todas as animações); troca só raça e visual -->
+				<node id="GameObjects">
+					<attribute id="CharacterVisualResourceID" type="FixedString" value="1771f02a-0ca3-40f0-ae98-e236c6b26103"/>
+					<!-- Raça de equipamento própria, sem visuais em nenhum item: armaduras/roupas não aparecem, só a armadura animada (armas continuam visíveis) -->
+					<attribute id="EquipmentRace" type="guid" value="a17d5a75-3fba-4d3a-be7f-2bca8f0ef55b"/>
+					<attribute id="LevelName" type="FixedString" value=""/>
+					<attribute id="MapKey" type="FixedString" value="e44575a3-3965-44e2-a99c-381c1c8274ea"/>
+					<attribute id="Name" type="LSString" value="Simulacrum_Male_Player"/>
+					<attribute id="ParentTemplateId" type="FixedString" value="fd7f2707-8f86-4836-bda8-e0db99c389cc"/>
+					<attribute id="Race" type="guid" value="c0169f32-963d-41ac-a42a-e4e889fc52e2"/>
+					<attribute id="Type" type="FixedString" value="character"/>
+					<children>
+						<node id="LocomotionParams"/>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

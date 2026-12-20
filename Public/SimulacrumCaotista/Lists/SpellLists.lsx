@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<save>
+    <version major="4" minor="0" revision="9" build="331"/>
+    <region id="SpellLists">
+        <node id="root">
+            <children>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Caotista nv3"/>
+                    <attribute id="Spells" type="LSString" value="Shout_Shield_Wizard;Target_ChaosBolt"/>
+                    <attribute id="UUID" type="guid" value="344c6a07-da88-46e7-9415-195be387cbda"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Caotista nv5"/>
+                    <attribute id="Spells" type="LSString" value="Shout_MirrorImage;Projectile_ScorchingRay"/>
+                    <attribute id="UUID" type="guid" value="1026f406-e671-4392-beab-3018cb76bafc"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Caotista nv9"/>
+                    <attribute id="Spells" type="LSString" value="Target_Haste;Shout_Blink"/>
+                    <attribute id="UUID" type="guid" value="c3fcb5fb-d705-4ca7-8205-f4e3599fe31d"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Caotista nv13"/>
+                    <attribute id="Spells" type="LSString" value="Shout_FireShield;Target_Confusion"/>
+                    <attribute id="UUID" type="guid" value="c1ee2e8d-f8a4-40d6-9644-35adabfafcdb"/>
+                </node>
+                <node id="SpellList">
+                    <attribute id="Comment" type="LSString" value="Caotista nv17"/>
+                    <attribute id="Spells" type="LSString" value="Zone_ConeOfCold;ProjectileStrike_ConjureVolley"/>
+                    <attribute id="UUID" type="guid" value="7dbc5003-1bf7-4923-978d-74bcc760880a"/>
+                </node>
+            </children>
+        </node>
+    </region>
+</save>
