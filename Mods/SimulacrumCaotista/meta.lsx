@@ -24,7 +24,7 @@
           </children>
         </node>
         <node id="ModuleInfo">
-          <attribute id="Author" type="LSString" value="TODO-autor"/>
+          <attribute id="Author" type="LSString" value="LucasRamos13"/>
           <attribute id="CharacterCreationLevelName" type="FixedString" value=""/>
           <attribute id="Description" type="LSString" value="Simulacrum (playable construct race based on the Animated Armor) and Caotista (Wild Magic firearms subclass for the Artificer; requires Artificer, Wild Magic D100 and Script Extender)."/>
           <attribute id="Folder" type="LSString" value="SimulacrumCaotista"/>
