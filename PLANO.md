@@ -16,11 +16,8 @@ Mod único `SimulacrumCaotista` (UUID 085f82ea-47e4-4496-b05e-876c83c013bc), for
 
 ## Parte 1 — BG3 — Simulacrum (raça de constructos estilo warforged)
 
-Mod `Simulacrum` (UUID 0125994d-b4db-4b85-8d86-4f89514b723a). Visual fixo: Animated Armor (equipamento não aparece).
-
-### Como gerar
-
-`build/empacotar.sh` (gera `build/out/SimulacrumCaotista.pak`) ou `build/empacotar.sh --instalar` (copia para a pasta Mods do Proton).
+Antes era o mod separado `Simulacrum` (UUID 0125994d-b4db-4b85-8d86-4f89514b723a, aposentado). Visual fixo: Animated Armor
+(equipamento não aparece).
 
 ### Estado
 
@@ -29,26 +26,30 @@ Mod `Simulacrum` (UUID 0125994d-b4db-4b85-8d86-4f89514b723a). Visual fixo: Anima
   Sentry's Rest, Specialised Design + escolha de 1 perícia)
 - [x] Habilidades de defesa/armas de fogo escritas e empacotadas:
   - Nv1 Ballistic Training (proficiência bestas/armas de fogo do Artificer + RollBonus à distância +1)
-  - Nv1 Forearm Cannon (Projectile_Simulacrum_ForearmCannon: base Eldritch Blast, 2d6/3d6/4d6 Força, CON, 1x/descanso curto)
-  - Nv3 Deflecting Plates (Interrupt OnPreDamage, qualquer ataque que acerte, -(1d10+CON), reação, 1x/descanso curto)
+  - Nv1 Forearm Cannon (passiva que libera `Interrupt_Simulacrum_ForearmCannon`: reação quando um inimigo sai do alcance
+    corpo a corpo, dispara `Projectile_Simulacrum_ForearmCannon`, base Eldritch Blast, 2d6/3d6/4d6 Força nos nv 1/5/11,
+    ataque com arma à distância, sem limite por descanso)
+  - Nv3 Deflecting Plates (passiva: reduz dano cortante/perfurante/contundente pelo bônus de proficiência, 2 a 6,
+    escada por nível com `CharacterLevelGreaterThan`, sem limite por descanso)
   - Nv5 Bastion Mode (passiva alternável -> status SIMULACRUM_BASTION: CA+2, vantagem à distância e Atletismo, imune a Prone, sem movimento)
-- [ ] Testar tudo no jogo (criador de personagem, nv1, nv3, nv5)
+- [ ] Testar tudo no jogo (criador de personagem, nv1, nv3, nv5); em especial o interrupt do canhão disparando e a
+  redução das placas aparecendo no registro de combate
 - [ ] (Opcional) Protocolo Titã: transformação em Steel Watcher
 
 ### Estrutura
 
 ```
-Mods/SimulacrumCaotista/meta.lsx                       identidade do mod (UUID, versão, dependências)
-Public/SimulacrumCaotista/Races/Races.lsx              entrada da raça (+ sub-raças)
-Public/SimulacrumCaotista/Tags/<uuid>.lsx              tag da raça (diálogos, ficha)
-Public/SimulacrumCaotista/Progressions/*.lsx           o que a raça ganha por nível
-Public/SimulacrumCaotista/Lists/SpellLists.lsx         listas de magias concedidas
-Public/SimulacrumCaotista/Stats/Generated/Data/*.txt   passivas / habilidades raciais
-Public/SimulacrumCaotista/RootTemplates/*.lsx          4 templates de jogador (F, F forte, M, M forte) -> .lsf
-Public/SimulacrumCaotista/Content/[PAK]_CharacterVisuals/  CharacterVisualBank (corpo/cabeça) -> _merged.lsf
-Public/SimulacrumCaotista/CharacterCreationPresets/    4 presets do criador de personagem
-Public/SimulacrumCaotista/GUI/Assets/CC/icons_races/   ícone da raça (196x196 DDS, via ImpUI)
-Localization/English/Simulacrum.xml            textos -> .loca
+Mods/SimulacrumCaotista/meta.lsx                                identidade do mod (compartilhado com o Caotista)
+Public/SimulacrumCaotista/Races/Races.lsx                       entrada da raça
+Public/SimulacrumCaotista/Tags/<uuid>.lsx                       tag da raça (diálogos, ficha) -> .lsf
+Public/SimulacrumCaotista/Progressions/Progressions.lsx         progressões nv1/3/5 da raça (+ as do Caotista)
+Public/SimulacrumCaotista/Stats/Generated/Data/*.txt            passivas, interrupt, status e projétil (seção do Caotista no fim)
+Public/SimulacrumCaotista/RootTemplates/Simulacrum.lsx          1 template de jogador (masculino) -> _merged.lsf
+Public/SimulacrumCaotista/Content/[PAK]_CharacterVisuals/Simulacrum.lsx  CharacterVisualBank (corpo/elmo) -> _merged.lsf
+Public/SimulacrumCaotista/CharacterCreation/                    visual de aparência do criador de personagem
+Public/SimulacrumCaotista/CharacterCreationPresets/             1 preset do criador de personagem (masculino)
+Public/Game/GUI/Assets/CC/icons_races/Simulacrum.DDS            ícone da raça (196x196, DXT5)
+Localization/English/Simulacrum.xml                             textos -> .loca
 ```
 
 IDs já gerados: `build/uuids.txt`.
@@ -72,7 +73,7 @@ Robôs/constructos humanoides existentes e quantas animações o esqueleto tem:
 ### Ferramentas instaladas
 
 - `divine` (em `~/.local/bin`): LSLib 1.20.4 via Wine + .NET 8.0.34 portátil (prefixo em `~/.cache/bg3-tools/wineprefix`).
-  Caminhos via `winepath -w`. Ex.: `divine -g bg3 -a create-package -s "$(winepath -w build/RacaRobo)" -d "$(winepath -w build/out/RacaRobo.pak)"`
+  Caminhos via `winepath -w`. Ex.: `divine -g bg3 -a create-package -s "$(winepath -w build/staging/SimulacrumCaotista)" -d "$(winepath -w build/out/SimulacrumCaotista.pak)"`
 
 ### Fases
 
@@ -101,7 +102,7 @@ Robôs/constructos humanoides existentes e quantas animações o esqueleto tem:
 - [x] Extrair `Shared.pak`/`Gustav.pak` (só arquivos de raça/tags/presets/visuais) para `referencia/vanilla/`
 - [x] Copiar valores atuais das dependências Shared/Gustav para o `meta.lsx`
 - [x] Confirmar os UUIDs de raça/templates/EquipmentRace a partir dos arquivos do jogo (as fontes divergem)
-- [x] Sem dependência de Community Library/ImpUI na v1 (sem ícone próprio de raça)
+- [x] Sem dependência de Community Library/ImpUI (o ícone da raça vai direto em `Public/Game/GUI/Assets/CC/icons_races/`)
 
 ### Referências
 
@@ -114,10 +115,9 @@ Robôs/constructos humanoides existentes e quantas animações o esqueleto tem:
 - Ícone da raça: `Public/Game/GUI/Assets/CC/icons_races/Simulacrum.DDS` (o jogo busca `<Name da raça>.DDS`; vanilla é BC7 196×196, silhueta branca; o nosso é DXT5 gerado de `arte/icone_raca.svg`).
 - Roupas da classe apareciam por cima: o template herdava `EquipmentRace` de humano. Agora usa uma `EquipmentRace` própria (a17d5a75-…), sem visuais em nenhum item → só a armadura animada aparece. A testar.
 
-### Sem limites por descanso (pedido do usuário)
-- Canhão de Antebraço: deixou de ser magia 1×/descanso curto. Agora é passiva que libera `Interrupt_Simulacrum_ForearmCannon`: ataque de oportunidade (reação) com o canhão quando um inimigo sai do alcance corpo a corpo. A rolagem passou a ser ataque com arma à distância.
-- Placas Defletoras: deixou de ser reação 1×/descanso curto. Agora é passiva: reduz dano cortante/perfurante/contundente pelo bônus de proficiência (escada por nível com `CharacterLevelGreaterThan`).
-- A testar: o interrupt do canhão disparando; a redução aparecendo no registro de combate.
+### Histórico: fim dos limites por descanso
+- Forearm Cannon e Deflecting Plates eram usos de 1×/descanso curto (magia e reação, respectivamente). Viraram passivas
+  sem limite, como descrito em [Estado](#estado).
 
 ---
 
